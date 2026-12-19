@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# Neigberhood
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the Neigberhood source code and existing documentation. · TypeScript
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von Neigberhood entdecken. · TypeScript
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de Neigberhood. · TypeScript
+
+</details>
+
+---
+
 # Neighborhood Community Hub
 
 A modern neighborhood community platform built with a modular monolith architecture, featuring Next.js BFF, Express API, MongoDB, and AI-powered chatbot integration.
